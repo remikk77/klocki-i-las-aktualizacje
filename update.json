@@ -1,9 +1,9 @@
 {
   "product": "klocki-i-las",
-  "version": "5.2.0",
-  "date": "2026-11-14",
+  "version": "5.3.0",
+  "date": "2026-12-31",
   "electron": "45",
-  "notes": "- **Kopalnie**: pod ziemią są teraz wielkie kopalnie – długie korytarze z drewnianymi podporami i latarniami, boczne odnogi, duża sala pośrodku i cztery sale na końcach ze skrzyniami. Ściany są pełne węgla, żelaza, złota i diamentów. Wejście to długi zjazd w dół, oznaczony **bramą z belek i latarnią** (szukaj jej na powierzchni, daleko od startu). Nowy generator terenu nr 6; stary świat dostaje kopalnie przy „Kontynuuj” (z kopią zapasową), a wszystko poza kopalniami zostaje bez zmian.\n- W kopalniach jest dużo węgla (najczęstsza ruda w ścianach), a do tego żelazo, złoto i diamenty.\n- Rudy (węgiel, żelazo, złoto, diament) **zawsze trafiają do plecaka**, nawet gdy jest pełny, i pokazuje się napis „+1 …”. Żelazo, złoto i diament wymagają kamiennego kilofa.\n- Nowe ulepszenia w sklepie, każde za **1000 zł**: kilof Mistrzowski (kopie najszybciej), latarka Słoneczna (widać najdalej), plecak Bez dna (1024 miejsc) i buty Rakietowe (najszybszy bieg).\n- **Tryb Hardcore** w menu (po wybraniu gracza): jedno życie. Gdy zginiesz, świat Hardcore zostaje skasowany i tracisz plecak (pieniądze i ulepszenia zostają). To osobna gra – zwykły świat jest bezpieczny. Na ekranie widać napis „HARDCORE”.",
+  "notes": "- **Nowa, bardziej realistyczna grafika w stylu Minecrafta**:\n  - Nowe tekstury wszystkich bloków – szczegółowe piksele 16×16 jak w Minecrafcie: trawa z nierównym brzegiem darni, kamień z plamami i żyłkami, kora i słoje drewna, kamyki w żwirze i bruku, błyszczące rudy, dachówki, regały z książkami.\n  - Liście mają prześwity (widać przez nie niebo), a liście i trawa delikatnie **kołyszą się na wietrze**.\n  - **Światło i cień**: w jaskiniach, kopalniach i pod nawisami skał jest ciemniej, w domach światło wpada przez okna i drzwi, narożniki mają miękkie cienie. Pochodnie, latarnie i latarka świecą ciepłym światłem. W nocy światło księżyca jest chłodne i niebieskie.\n  - **Niebo**: płynne przejście kolorów od horyzontu do góry, pomarańczowa zorza o świcie i zachodzie słońca, kwadratowe słońce i księżyc jak w Minecrafcie, więcej gwiazd. Mgła w oddali ma kolor nieba.\n  - **Chmury 3D z klocków** płyną po niebie; gdy jest pochmurno, chmur przybywa, a o zmierzchu barwią się na pomarańczowo.\n  - **Woda**: przezroczysta, z falami, odbiciem nieba i błyskiem słońca; jej powierzchnia jest lekko poniżej brzegu.\n  - Pęknięcia na kopanym bloku (jak w Minecrafcie) i ikony bloków w pasku jako małe sześciany.\n- **Tryb kreatywny** (w menu po wybraniu gracza): osobny świat do budowania. **Wszystkie bloki bez końca** (I – ekwipunek kreatywny z zakładkami: budulec, natura, dom i meble, światło), **latanie** (dwa razy Spacja albo F; Spacja – w górę, Shift – w dół, Ctrl – szybciej), bloki znikają od jednego kliknięcia, środkowy przycisk myszy bierze blok, na który patrzysz. Nie ma stworów, obrażeń ani głodu. W ekwipunku można też zmienić porę dnia i pogodę. Zwykły świat, plecak i pieniądze się nie zmieniają, a noce w trybie kreatywnym się nie liczą.\n- Zasady gry, generator terenu i zapisy bez zmian – stare światy i gracze działają jak dotąd.",
   "files": [
     {
       "path": "main.js",
@@ -27,13 +27,13 @@
     },
     {
       "path": "renderer/style.css",
-      "sha256": "7b9dc6527be7e5218cb1c85c70cce63ed6c598008ea4fb5bd3c5845a84b46048",
-      "size": 16106
+      "sha256": "c8b51d927716c0db87c48927d0b54bb22261ec7395a4609c4adbb3172b441444",
+      "size": 16394
     },
     {
       "path": "renderer/bundle.js",
-      "sha256": "b93d618a464cca874910bcd4e3cbd9f97d62299aa9ceb5d2a7ebd36667fc9d79",
-      "size": 957227
+      "sha256": "fa593fb1d1f674ed7e334d43427270ae91c42fb61c471d517e22c77b885b22ef",
+      "size": 988231
     }
   ]
 }

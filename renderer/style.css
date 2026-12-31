@@ -153,3 +153,7 @@ details.verlog summary { cursor: pointer; font-size: 17px; }
 .verbody { font-size: 14px; line-height: 1.4; padding: 4px 0 2px; }
 .verbody ul { margin: 2px 0 2px 18px; padding-left: 8px; }
 .verlist { max-height: 56vh; overflow-y: auto; margin: 8px 0; }
+/* tryb kreatywny */
+.crebar { margin: 8px 0 12px; padding: 6px; background: rgba(0,0,0,.25); border-radius: 10px; }
+.slotc.cre:hover { border-color: #9fd0ff; background: rgba(60,100,150,.45); }
+#hud.creative #hearts, #hud.creative #food, #hud.creative #air { display: none !important; }
